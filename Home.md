@@ -1,5 +1,8 @@
-MagnusBilling Documentation.
+# MagnusBilling Community.
 
-This WIKI provides instructions on how to manually install and configure MagnusBilling on a LINUX server.
+Many years of feedback and suggestions made MagnusBilling the powerful tool it is today. Want to help make MagnusBilling even better? At the right side, there is a developer guide to get you started.
 
-Feel free to edit and improve MBilling documentation. But after edit, send us a email to info@magnussolution.com to our team aprove your contribution. Regards
+## The benefits for You
+* Get better insights in technical auditing
+* Show it on your resume as a volunteering activity
+* Add MagnusBilling on your LinkedIn profile, it is well-known and might get you new opportunities
