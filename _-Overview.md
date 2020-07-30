@@ -1,7 +1,0 @@
-MBilling VoIP Softswitch with Billing and Routing MBilling is an advanced system that enables alternative telecoms to provide flexible voice services, effectively manage service offerings and grow their voice businesses due to the systems stability and high traffic scalability. MBilling integrates the core AAA functions: Authentication, Authorization, and Accounting with vital functions that facilitate the effective management of all billing/routing-related processes:
-
-Customers Services Finances Services distribution Reporting Traffic partners User rights
-
-On the business side, MBilling makes possible the deployment of services with high-quality and flexibility within any VoIP business model; on the technical side the system maintains seamless performance at high and rapidly increasing traffic volume. The optimal combination of functions, the adaptability to every VoIP business model and rate-plan settings, as well as its stability, make MBilling the absolute billing/routing and customer care solution for Voice Over IP/Broadband businesses worldwide. Core development is largely coordinated online.
-
-Code review our team are constantly checking the code to find Bugs and FIX it. If you found un BUG open a topic in the MBilling forum describing the BUG.
