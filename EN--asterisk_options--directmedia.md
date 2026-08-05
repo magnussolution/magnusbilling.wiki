@@ -30,4 +30,4 @@ depend on Asterisk staying in the media path.
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/asterisk_options/directmedia.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/asterisk_options/directmedia.rst)

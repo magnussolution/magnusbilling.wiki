@@ -1,1 +1,1 @@
-[Documentation source](https://github.com/magnussolution/magnusbilling8/tree/source/wiki/en) · [Report an issue](https://github.com/magnussolution/magnusbilling8/issues) · English documentation generated from the MagnusBilling 8 RST sources.
+[Documentation source](https://github.com/magnussolution/magnusbilling/tree/source/wiki/en) · [Report an issue](https://github.com/magnussolution/magnusbilling/issues) · English documentation generated from the MagnusBilling 8 RST sources.

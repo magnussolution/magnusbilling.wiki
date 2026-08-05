@@ -60,4 +60,4 @@ upgrade; installing the web source alone does not migrate every PBX setting.
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/whats_new_mb8.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/whats_new_mb8.rst)

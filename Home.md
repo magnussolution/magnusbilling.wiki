@@ -37,8 +37,8 @@ billing, Asterisk 20, PJSIP, campaigns, and integrations.
 
 ## Need help or want to contribute?
 
-- [Report a documentation problem](https://github.com/magnussolution/magnusbilling8/issues/new)
-- [View the documentation source](https://github.com/magnussolution/magnusbilling8/tree/source/wiki/en)
+- [Report a documentation problem](https://github.com/magnussolution/magnusbilling/issues/new)
+- [View the documentation source](https://github.com/magnussolution/magnusbilling/tree/source/wiki/en)
 - [Open the complete documentation index](EN--index)
 
 > **Documentation policy:** The public Wiki is maintained in English. These

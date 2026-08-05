@@ -80,4 +80,4 @@ But you may be wondering if the customer calls 5511988551234, the "SELECT" would
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/find_rate.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/find_rate.rst)

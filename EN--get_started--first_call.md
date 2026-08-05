@@ -74,4 +74,4 @@ firewall/NAT separately. For audio problems, see the
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/get_started/first_call.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/get_started/first_call.rst)

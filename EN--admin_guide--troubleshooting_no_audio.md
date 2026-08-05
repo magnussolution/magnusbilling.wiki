@@ -75,4 +75,4 @@ If after checking this the issue continues, please send us:
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/admin_guide/troubleshooting_no_audio.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/admin_guide/troubleshooting_no_audio.rst)

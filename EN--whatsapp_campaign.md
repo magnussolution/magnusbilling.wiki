@@ -170,4 +170,4 @@ MagnusBilling does not control Meta's network, approvals, delivery, pricing, rec
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/whatsapp_campaign.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/whatsapp_campaign.rst)

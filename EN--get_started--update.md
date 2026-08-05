@@ -1,6 +1,6 @@
 # Update MagnusBilling
 
-Our team works daily to add new functions and solve problems. You can see the changes made in the link https://github.com/magnussolution/magnusbilling8/commits/source.
+Our team works daily to add new functions and solve problems. You can see the changes made in the link https://github.com/magnussolution/magnusbilling/commits/source.
 
 Therefore, our team recommends that you keep your server up to date.
 
@@ -32,4 +32,4 @@ the group permissions in the menu and group module settings.
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/get_started/update.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/get_started/update.rst)

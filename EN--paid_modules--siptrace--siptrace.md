@@ -183,4 +183,4 @@ SIPTrace only captures traffic that passes through the monitored interface and p
 
 ---
 
-[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling8/edit/source/wiki/en/paid_modules/siptrace/siptrace.rst)
+[Documentation home](Home) · [Documentation index](EN--index) · [Edit this page](https://github.com/magnussolution/magnusbilling/edit/source/wiki/en/paid_modules/siptrace/siptrace.rst)
