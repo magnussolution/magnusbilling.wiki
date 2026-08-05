@@ -48,6 +48,7 @@
 ## Security
 
 - [Iptables](EN--security--iptables)
+- [Secure ATA provisioning](EN--security--ata_provisioning)
 
 ## Administration
 
