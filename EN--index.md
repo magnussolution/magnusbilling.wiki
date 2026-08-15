@@ -49,6 +49,7 @@
 
 - [Iptables](EN--security--iptables)
 - [Secure ATA provisioning](EN--security--ata_provisioning)
+- [STIR/SHAKEN on the OpenSIPS 3.6 proxy](EN--security--stir_shaken_opensips)
 
 ## Administration
 

@@ -33,6 +33,7 @@ billing, Asterisk 20, PJSIP, campaigns, and integrations.
 - [Troubleshoot calls without audio](EN--admin_guide--troubleshooting_no_audio)
 - [Troubleshoot errors when saving](EN--admin_guide--troubleshooting_save_errors)
 - [Firewall and security](EN--security--iptables)
+- [Configure STIR/SHAKEN on OpenSIPS 3.6](EN--security--stir_shaken_opensips)
 - [Technical architecture guide](EN--ai_codebase_guide)
 
 ## Need help or want to contribute?

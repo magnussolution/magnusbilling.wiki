@@ -22,6 +22,7 @@
 - [No-audio troubleshooting](EN--admin_guide--troubleshooting_no_audio)
 - [Save-error troubleshooting](EN--admin_guide--troubleshooting_save_errors)
 - [Security](EN--security--iptables)
+- [STIR/SHAKEN](EN--security--stir_shaken_opensips)
 
 ### Billing
 
