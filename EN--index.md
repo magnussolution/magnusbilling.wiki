@@ -48,6 +48,7 @@
 ## Security
 
 - [Iptables](EN--security--iptables)
+- [Restrict root panel login by SSH IP authorization](EN--security--root_panel_ip_allowlist)
 - [Secure ATA provisioning](EN--security--ata_provisioning)
 - [STIR/SHAKEN on the OpenSIPS 3.6 proxy](EN--security--stir_shaken_opensips)
 
